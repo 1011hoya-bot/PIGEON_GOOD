@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pigeon Goodness Ministry</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="halo"></div>
+    <header class="hero">
+      <p class="eyebrow">Official Temple of Feathered Fabulousness</p>
+      <h1>All Hail the Good Pigeon</h1>
+      <img
+        class="hero-bird"
+        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80"
+        alt="Majestic pigeon posing like a rooftop monarch"
+      />
+      <p class="lead">
+        Kneel (politely) before the humble sky potato—provider of sidewalk
+        gossip, urban fashion, and relentless optimism.
+      </p>
+      <div class="cta-row">
+        <button id="seed-offering">Offer Sacred Seeds</button>
+        <button id="praise-refresh">Summon Fresh Praise</button>
+      </div>
+      <p class="counter">
+        Offerings today: <span id="seed-count">0</span> kernels of devotion.
+      </p>
+    </header>
+
+    <main>
+      <section class="miracles">
+        <h2>Daily Miracles</h2>
+        <div class="miracle-grid">
+          <article>
+            <h3>Air Recycling</h3>
+            <p>
+              Pigeons flap the city air exactly 12% cleaner, according to a
+              study by enthusiastic pigeon fans.
+            </p>
+          </article>
+          <article>
+            <h3>Fashion Icons</h3>
+            <p>
+              Two-tone feathers? Iridescent neck floof? They invented street
+              couture before it was cool.
+            </p>
+          </article>
+          <article>
+            <h3>GPS Backup</h3>
+            <p>
+              Lost? Simply follow a pigeon—ancient navigators called them
+              “feathered maps with snacks.”
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <h2>Witness Statements</h2>
+        <div class="testimonial-card">
+          <p>
+            “A pigeon nodded at me before a job interview. I got the position
+            and a free bagel. Coincidence? Absolutely not.”
+          </p>
+          <span>— Avery, Devotee Level 3</span>
+        </div>
+        <div class="testimonial-card">
+          <p>
+            “My car was blessed repeatedly. Now it sparkles with character and
+            never gets towed.”
+          </p>
+          <span>— Riley, Parking Prophet</span>
+        </div>
+      </section>
+
+      <section class="praise-generator">
+        <h2>Auto-Praise Oracle</h2>
+        <p id="praise-line">
+          Pigeons translate crumbs into pure joy faster than any known wizard.
+        </p>
+        <small>Refresh above if additional reverence is required.</small>
+      </section>
+
+      <section class="pledge">
+        <h2>Join the Feathered Fandom</h2>
+        <form id="pledge-form">
+          <label>
+            Name or Pigeon Alias
+            <input type="text" id="pledge-name" required placeholder="Sky Friend" />
+          </label>
+          <label>
+            Favorite Pigeon Quality
+            <input type="text" id="pledge-quality" placeholder="Unbothered strut" />
+          </label>
+          <label class="consent">
+            <input type="checkbox" id="pledge-consent" required />
+            I promise to cheer whenever a pigeon walks like it owns the plaza.
+          </label>
+          <button type="submit">Submit Devotion</button>
+        </form>
+        <p id="pledge-response"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Crafted with coo-dination. No pigeons were inconvenienced—most demanded
+        snacks.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
